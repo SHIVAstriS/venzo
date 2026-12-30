@@ -1,0 +1,126 @@
+<section class="services-section">
+
+    <div class="services-container">
+
+        <!-- SECTION HEADING -->
+        <div class="section-heading">
+
+            <span class="section-eyebrow">
+                WHAT WE DO
+            </span>
+
+            <h2>
+                Technology That Moves
+                <span>Business Forward.</span>
+            </h2>
+
+            <p>
+                We build intelligent digital solutions that help businesses
+                innovate, grow and stay ahead in a rapidly evolving world.
+            </p>
+
+        </div>
+
+        <!-- SERVICES GRID -->
+        <div class="services-grid">
+
+            @for (service of visibleServices; track service.number) {
+
+            <article class="service-card">
+
+                <!-- CARD TOP -->
+                <div class="card-top">
+
+                    <span class="service-number">
+                        {{ service.number }}
+                    </span>
+
+                    <div class="service-icon">
+                        {{ service.icon }}
+                    </div>
+
+                </div>
+
+                <!-- CARD CONTENT -->
+                <div class="card-content">
+
+                    <h3>
+                        {{ service.title }}
+                    </h3>
+
+                    <p>
+                        {{ service.description }}
+                    </p>
+
+                </div>
+
+                <!-- CARD LINK -->
+                <a routerLink="/services" class="service-link">
+
+                    <span>Explore Service</span>
+
+                    <span class="link-arrow">↗</span>
+
+                </a>
+
+            </article>
+
+            }
+
+        </div>
+
+        <!-- VIEW MORE / LESS -->
+        <div class="view-more-wrapper">
+
+            <button type="button" class="view-more-btn" (click)="toggleServices()"
+                [attr.aria-expanded]="showAllServices">
+
+                <span class="button-text">
+                    {{ showAllServices ? 'View Less' : 'View More Services' }}
+                </span>
+
+                <span class="button-arrow">
+                    {{ showAllServices ? '↑' : '↓' }}
+                </span>
+
+            </button>
+
+            <p class="view-more-hint">
+                {{ showAllServices
+                ? 'Showing all services'
+                : 'Discover more of our capabilities' }}
+            </p>
+
+        </div>
+
+        <!-- BOTTOM CTA -->
+        <div class="services-bottom-cta">
+
+            <div class="cta-content">
+
+                <span class="cta-eyebrow">
+                    HAVE A PROJECT IN MIND?
+                </span>
+
+                <h3>
+                    Let's build something
+                    <span>remarkable together.</span>
+                </h3>
+
+                <p>
+                    Tell us your vision. We'll help transform it into a
+                    powerful digital solution.
+                </p>
+
+            </div>
+
+            <a routerLink="/contact" class="cta-button">
+                Let's Talk
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>

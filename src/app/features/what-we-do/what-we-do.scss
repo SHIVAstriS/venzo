@@ -1,0 +1,638 @@
+/* =========================================
+   MAIN SECTION
+========================================= */
+
+.services-section {
+    width: 100%;
+    padding: 120px 5%;
+    background: #080b14;
+    color: #ffffff;
+    overflow: visible;
+    box-sizing: border-box;
+}
+
+.services-container {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.section-heading {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto 75px;
+    text-align: center;
+
+    .section-eyebrow {
+        display: inline-block;
+        color: #ff922b;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        margin-bottom: 22px;
+    }
+
+    h2 {
+        font-size: clamp(38px, 4.5vw, 65px);
+        line-height: 1.2;
+        font-weight: 700;
+        letter-spacing: -2px;
+        margin: 0 0 22px;
+
+        span {
+            display: block;
+            color: #ff922b;
+        }
+    }
+
+    p {
+        max-width: 600px;
+        margin: 0 auto;
+        color: #a8b1c2;
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
+
+/* =========================================
+   SERVICES GRID
+========================================= */
+
+.services-grid {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    column-gap: 45px;
+    row-gap: 40px;
+
+    align-items: stretch;
+    justify-items: stretch;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.service-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 420px;
+    height: auto;
+    padding: 35px 32px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: linear-gradient(145deg, #111827, #0d1422);
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 18px;
+
+    position: relative;
+    overflow: visible;
+    box-sizing: border-box;
+
+    transition:
+        transform 0.35s ease,
+        border-color 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease;
+
+    &::before {
+        content: '';
+        position: absolute;
+        width: 180px;
+        height: 180px;
+        top: -70px;
+        right: -70px;
+
+        background: rgba(255, 132, 0, 0.12);
+        filter: blur(55px);
+        border-radius: 50%;
+
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    &:hover {
+        transform: translateY(-10px) scale(1.02);
+
+        border-color: rgba(255, 146, 43, 0.65);
+
+        box-shadow:
+            0 20px 50px rgba(0, 0, 0, 0.35),
+            0 0 25px rgba(255, 132, 0, 0.12);
+
+        background: linear-gradient(145deg, #1c2535, #131c2b);
+
+        .service-icon {
+            transform: scale(1.1) rotate(5deg);
+            color: #ffffff;
+            background: #f97316;
+        }
+
+        .service-link {
+            color: #ffad55;
+
+            .link-arrow {
+                transform: translate(5px, -3px);
+            }
+        }
+    }
+}
+
+/* =========================================
+   CARD TOP
+========================================= */
+
+.card-top {
+    width: 100%;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 1;
+}
+
+.service-number {
+    color: #8290a5;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.service-icon {
+    width: 65px;
+    min-width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+    color: #ff922b;
+
+    background: rgba(255, 132, 0, 0.12);
+    border: 1px solid rgba(255, 146, 43, 0.2);
+    border-radius: 16px;
+
+    transition: all 0.35s ease;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.card-content {
+    width: 100%;
+    position: relative;
+    z-index: 1;
+
+    margin-top: 40px;
+    flex: 1;
+
+    h3 {
+        color: #f1f5f9;
+        font-size: 21px;
+        line-height: 1.45;
+        font-weight: 650;
+
+        margin: 0 0 15px;
+
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    p {
+        color: #b2bdce;
+        font-size: 14px;
+        line-height: 1.9;
+
+        margin: 0;
+
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+}
+
+/* =========================================
+   SERVICE LINK
+========================================= */
+
+.service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    width: fit-content;
+    margin-top: 30px;
+
+    color: #e0e7f1;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    position: relative;
+    z-index: 1;
+
+    transition: color 0.3s ease;
+
+    .link-arrow {
+        font-size: 19px;
+        transition: transform 0.3s ease;
+    }
+}
+
+/* =========================================
+   VIEW MORE / VIEW LESS
+========================================= */
+
+.view-more-wrapper {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    margin: 65px auto 0;
+    gap: 15px;
+}
+
+/* BUTTON */
+
+.view-more-btn {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    min-width: 230px;
+    padding: 17px 32px;
+
+    color: #ffffff;
+
+    background: linear-gradient(135deg, #ff922b, #ff5e00);
+
+    border: 1px solid rgba(255, 166, 77, 0.7);
+    border-radius: 50px;
+
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+
+    cursor: pointer;
+    overflow: hidden;
+
+    box-shadow:
+        0 6px 20px rgba(255, 115, 0, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+
+    /* SHINE EFFECT */
+
+    &::before {
+        content: '';
+        position: absolute;
+
+        top: 0;
+        left: -100%;
+
+        width: 60%;
+        height: 100%;
+
+        background: linear-gradient(110deg,
+                transparent,
+                rgba(255, 255, 255, 0.25),
+                transparent);
+
+        transform: skewX(-20deg);
+        transition: left 0.6s ease;
+    }
+
+    &:hover {
+        transform: translateY(-5px);
+
+        background: linear-gradient(135deg, #ffa126, #ff6a00);
+
+        box-shadow:
+            0 12px 30px rgba(255, 115, 0, 0.35),
+            0 0 18px rgba(255, 115, 0, 0.12);
+
+        &::before {
+            left: 150%;
+        }
+
+        .button-arrow {
+            transform: translateY(4px);
+        }
+    }
+
+    &:active {
+        transform: translateY(-1px) scale(0.97);
+    }
+
+    .button-text {
+        position: relative;
+        z-index: 1;
+    }
+
+    .button-arrow {
+        position: relative;
+        z-index: 1;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 27px;
+        height: 27px;
+
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        border-radius: 50%;
+
+        font-size: 17px;
+
+        transition: transform 0.3s ease;
+    }
+}
+
+/* HINT TEXT */
+
+.view-more-hint {
+    margin: 0;
+
+    color: #929db0;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: 0.4px;
+
+    transition: color 0.3s ease;
+}
+
+.view-more-wrapper:hover .view-more-hint {
+    color: #ffad55;
+}
+
+/* =========================================
+   BOTTOM CTA
+========================================= */
+
+.services-bottom-cta {
+    width: 100%;
+    margin: 110px auto 0;
+    padding: 45px 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background: linear-gradient(110deg, #211b19, #101827);
+
+    border: 1px solid rgba(255, 146, 43, 0.2);
+    border-radius: 20px;
+
+    box-sizing: border-box;
+
+    .cta-eyebrow {
+        display: inline-block;
+        color: #ff922b;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+    }
+
+    h3 {
+        color: #ffffff;
+        font-size: clamp(25px, 3vw, 38px);
+        line-height: 1.4;
+        margin: 0 0 15px;
+        font-weight: 700;
+
+        span {
+            color: #ff922b;
+        }
+    }
+
+    p {
+        color: #a8b1c2;
+        font-size: 14px;
+        line-height: 1.8;
+        margin: 0;
+    }
+}
+
+/* CTA BUTTON */
+
+.cta-button {
+    flex-shrink: 0;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 16px 28px;
+
+    background: linear-gradient(135deg, #ff922b, #ff5e00);
+    color: #ffffff;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 650;
+
+    transition: 0.3s ease;
+
+    span {
+        font-size: 19px;
+    }
+
+    &:hover {
+        background: linear-gradient(135deg, #ffa126, #ff6a00);
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(255, 115, 0, 0.3);
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1250px) {
+
+    .services-grid {
+        max-width: 850px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+    .service-card {
+        min-height: 380px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .services-section {
+        padding: 80px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 45px;
+
+        h2 {
+            font-size: 38px;
+            letter-spacing: -1px;
+        }
+
+        p {
+            font-size: 14px;
+        }
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .service-card {
+        min-height: 340px;
+        padding: 22px 17px;
+        border-radius: 14px;
+
+        &:hover {
+            transform: translateY(-6px);
+        }
+    }
+
+    .service-icon {
+        width: 48px;
+        min-width: 48px;
+        height: 48px;
+        font-size: 23px;
+        border-radius: 12px;
+    }
+
+    .service-number {
+        font-size: 11px;
+    }
+
+    .card-content {
+        margin-top: 25px;
+
+        h3 {
+            font-size: 16px;
+        }
+
+        p {
+            font-size: 12px;
+            line-height: 1.8;
+        }
+    }
+
+    .service-link {
+        font-size: 12px;
+        margin-top: 25px;
+    }
+
+    .view-more-wrapper {
+        margin-top: 40px;
+        gap: 12px;
+    }
+
+    .view-more-btn {
+        min-width: 210px;
+        padding: 14px 25px;
+        font-size: 14px;
+    }
+
+    .view-more-hint {
+        font-size: 12px;
+    }
+
+    .services-bottom-cta {
+        margin-top: 75px;
+        padding: 30px 22px;
+
+        align-items: flex-start;
+        flex-direction: column;
+
+        h3 {
+            font-size: 27px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+    }
+
+    .service-card {
+        min-height: 300px;
+    }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .service-card,
+    .service-icon,
+    .service-link,
+    .view-more-btn,
+    .view-more-btn::before,
+    .view-more-btn .button-arrow,
+    .view-more-hint,
+    .cta-button {
+        transition: none;
+    }
+
+    .service-card:hover,
+    .cta-button:hover,
+    .view-more-btn:hover {
+        transform: none;
+    }
+}

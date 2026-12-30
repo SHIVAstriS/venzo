@@ -1,0 +1,361 @@
+<div class="about-page">
+
+    <!-- HERO -->
+    <section class="about-hero">
+        <div class="hero-inner">
+
+            <div class="hero-label reveal">
+                <span class="label-line"></span> GET TO KNOW US
+            </div>
+
+            <h1 class="reveal">
+                We believe technology
+                <span>should move</span> businesses forward
+            </h1>
+
+            <div class="hero-bottom reveal">
+                <p>
+                    At Vendorsman, we create thoughtful digital solutions that simplify everyday operations, empower people and help businesses grow with confidence
+                </p>
+
+                <a href="#our-story" class="discover-link">
+          Discover our story
+          <span>↓</span>
+        </a>
+            </div>
+
+        </div>
+
+        <div class="hero-art">
+            <div class="art-circle circle-one"></div>
+            <div class="art-circle circle-two"></div>
+            <div class="art-center">
+                <span>V</span>
+            </div>
+            <span class="art-caption">THINK. BUILD. TRANSFORM.</span>
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="intro-section" id="our-story">
+        <div class="section-label reveal">
+            <span>01</span> WHO WE ARE
+        </div>
+
+        <div class="intro-content">
+            <h2 class="reveal">
+                Different challenges
+                <span>One purpose.</span> Making work simpler
+            </h2>
+
+            <div class="intro-description reveal">
+                <p>
+                    Every business has its own way of working. But somewhere between everyday tasks, growing responsibilities and changing expectations, things can become complicated
+                </p>
+
+                <p>
+                    We started Vendorsman with a simple thought: what if technology could make those everyday processes easier, smarter and more connected?
+                </p>
+
+                <p>
+                    That thought continues to shape everything we create
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- STORY BANNER -->
+    <section class="story-section">
+        <div class="story-image">
+            <div class="story-image-content">
+                <span>OUR PHILOSOPHY</span>
+                <h2>
+                    Great technology begins with understanding people
+                </h2>
+            </div>
+            <div class="story-number">V.</div>
+        </div>
+
+        <div class="story-text reveal">
+            <span class="orange-overline">THE VENDORSMAN STORY</span>
+
+            <h2>
+                Built around
+                <span>real-world needs.</span>
+            </h2>
+
+            <p>
+                We believe the best technology doesn't make things more complicated. It removes unnecessary complexity
+            </p>
+
+            <p>
+                Our approach combines practical thinking, thoughtful design and modern technology to develop solutions that fit the way people actually work
+            </p>
+
+            <a href="#our-products" class="text-link">
+        Explore what we create <span>↗</span>
+      </a>
+        </div>
+    </section>
+
+
+    <!-- MISSION & VISION -->
+    <section class="purpose-section">
+
+        <div class="section-label reveal">
+            <span>02</span> WHAT DRIVES US
+        </div>
+
+        <div class="purpose-heading reveal">
+            <h2>
+                A clear purpose.
+                <span>A bigger possibility</span>
+            </h2>
+        </div>
+
+        <div class="purpose-grid">
+
+            <div class="purpose-card mission-card reveal">
+                <div class="purpose-top">
+                    <span>OUR MISSION</span>
+                    <span class="purpose-icon">↗</span>
+                </div>
+
+                <div class="purpose-bottom">
+                    <h3>Make everyday work effortless</h3>
+                    <p>
+                        To build accessible, reliable and meaningful digital solutions that simplify operations and help people focus on what matters most
+                    </p>
+                </div>
+            </div>
+
+            <div class="purpose-card vision-card reveal">
+                <div class="purpose-top">
+                    <span>OUR VISION</span>
+                    <span class="purpose-icon">✳</span>
+                </div>
+
+                <div class="purpose-bottom">
+                    <h3>Shape a smarter tomorrow</h3>
+                    <p>
+                        To become a trusted technology partner for businesses by continuously creating solutions that make a meaningful difference
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- STATISTICS -->
+    <section class="stats-section stat-section">
+        <div class="stats-heading reveal">
+            <span>03 / OUR JOURNEY</span>
+            <h2>
+                Small steps.
+                <span>Meaningful impact</span>
+            </h2>
+            <p>
+                Every solution we create starts with a question: how can we make this better?
+            </p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item reveal" *ngFor="let stat of stats; let i = index">
+                <div class="stat-number">
+                    {{ stat.value }}{{ stat.suffix }}
+                </div>
+                <p>{{ stat.label }}</p>
+            </div>
+        </div>
+
+        <p class="stats-note">
+            Our journey is still being written. These numbers represent our current product vision, not historical customer or usage claims
+        </p>
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="products-section" id="our-products">
+
+        <div class="section-label reveal">
+            <span>04</span> WHAT WE CREATE
+        </div>
+
+        <div class="products-heading reveal">
+            <h2>
+                Solutions made for
+                <span>the way you work.</span>
+            </h2>
+
+            <p>
+                We transform everyday business challenges into simple, connected digital experiences.
+            </p>
+        </div>
+
+        <div class="product-list">
+
+            <a routerLink="/products/hostel-management" class="product-card hostel-card reveal">
+
+                <div class="product-info">
+                    <span>01 / HOSTEL MANAGEMENT</span>
+                    <h3>
+                        Better living.
+                        <br> Smarter management
+                    </h3>
+                    <p>
+                        Simplifying hostel operations through connected resident, room, fee and attendance management
+                    </p>
+                    <span class="product-link">
+            Explore solution <span>↗</span>
+                    </span>
+                </div>
+
+                <div class="product-visual hostel-visual">
+                    <div class="visual-window">
+                        <div class="visual-top">
+                            <span></span><span></span><span></span>
+                            <small>HOSTEL OVERVIEW</small>
+                        </div>
+
+                        <div class="visual-content">
+                            <div class="visual-heading">Dashboard</div>
+                            <div class="visual-stats">
+                                <div><small>Residents</small><b>248</b></div>
+                                <div><small>Rooms</small><b>64</b></div>
+                            </div>
+                            <div class="visual-bar">
+                                <span></span>
+                            </div>
+                            <div class="visual-lines">
+                                <i></i><i></i><i></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <span class="product-arrow">↗</span>
+            </a>
+
+
+            <a routerLink="/products/sales/employee-management" class="product-card employee-card reveal">
+
+                <div class="product-info">
+                    <span>02 / EMPLOYEE MANAGEMENT</span>
+                    <h3>
+                        Empower people.
+                        <br> Organize progress
+                    </h3>
+                    <p>
+                        Creating a more organized approach to employee information, daily workflows and workforce management
+                    </p>
+                    <span class="product-link">
+            Explore solution <span>↗</span>
+                    </span>
+                </div>
+
+                <div class="product-visual employee-visual">
+                    <div class="employee-illustration">
+                        <div class="employee-circle">E</div>
+                        <div class="employee-block">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="employee-small">TEAMWORK</div>
+                    </div>
+                </div>
+
+                <span class="product-arrow">↗</span>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- VALUES -->
+    <section class="values-section">
+
+        <div class="section-label reveal">
+            <span>05</span> WHAT WE STAND FOR
+        </div>
+
+        <div class="values-heading reveal">
+            <h2>
+                Our values are not
+                <span>just words</span>
+            </h2>
+            <p>
+                They influence every idea, every decision and every solution we bring to life
+            </p>
+        </div>
+
+        <div class="values-grid">
+
+            <div class="value-card reveal">
+                <span class="value-index">01</span>
+                <div class="value-symbol">✳</div>
+                <h3>Innovation</h3>
+                <p>
+                    Always looking for better ways to solve everyday challenges
+                </p>
+            </div>
+
+            <div class="value-card reveal">
+                <span class="value-index">02</span>
+                <div class="value-symbol">◎</div>
+                <h3>Simplicity</h3>
+                <p>
+                    Making technology easier to understand, access and use
+                </p>
+            </div>
+
+            <div class="value-card reveal">
+                <span class="value-index">03</span>
+                <div class="value-symbol">◇</div>
+                <h3>Reliability</h3>
+                <p>
+                    Building dependable experiences that people can trust
+                </p>
+            </div>
+
+            <div class="value-card reveal">
+                <span class="value-index">04</span>
+                <div class="value-symbol">↗</div>
+                <h3>Growth</h3>
+                <p>
+                    Learning continuously and growing together with our customers
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="about-cta">
+
+        <div class="cta-inner reveal">
+            <span>LET'S BUILD SOMETHING MEANINGFUL</span>
+
+            <h2>
+                The future is built
+                <span>one idea at a time.</span>
+            </h2>
+
+            <p>
+                Have an idea, a challenge or a vision? We'd love to hear about it
+            </p>
+
+            <a routerLink="/lets-connect" class="cta-button">
+        Let's connect <span>↗</span>
+      </a>
+        </div>
+
+        <div class="cta-decoration">V.</div>
+
+    </section>
+
+</div>

@@ -1,0 +1,77 @@
+
+import { Routes } from '@angular/router';
+
+// Main pages
+import { Home } from './features/home/home';
+import { About } from './features/about/about';
+import { Products } from './features/products/products';
+import { Industries } from './features/industries/industries';
+import { Services } from './features/services/services';
+import { Careers } from './features/careers/careers';
+import { Contact } from './features/contact/contact';
+import { Solutions } from './features/solutions/solutions';
+import { HostelManagement } from './features/products/hostel-management/hostel-management';
+import { LetsConnect } from './features/lets-connect/lets-connect';
+import { EmployeeManagement } from './features/products/employee-management/employee-management';
+import { GetInTouch } from './features/get-in-touch/get-in-touch';
+export const routes: Routes = [
+
+  // Home
+  {
+    path: '',
+    component: Home,
+    pathMatch: 'full'
+  },
+
+  // Company
+  {
+    path: 'about',
+    component: About
+  },
+  {
+    path: 'careers',
+    component: Careers
+  },
+  {
+    path: 'contact',
+    component: Contact
+  },
+
+  // Products
+  {
+    path: 'products',
+    component: Products
+  },
+
+  // Industries
+  {
+    path: 'industries',
+    component: Industries
+  },
+
+  // Services
+  {
+    path: 'services',
+    component: Services
+  },
+
+  // Solutions
+  {
+    path: 'solutions',
+    component: Solutions
+  },
+  
+  { path: 'products/hostel-management', component: HostelManagement },
+{ path: 'lets-connect', component: LetsConnect },
+{ path: 'products/employee-management', component: EmployeeManagement },
+{
+  path: 'get-in-touch',
+  component: GetInTouch
+},
+  // Unknown routes (temporary fallback)
+  {
+    path: '**',
+    redirectTo: ''
+  }
+
+];
