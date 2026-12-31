@@ -263,7 +263,6 @@ constructor(private http: HttpClient) {}
   isTimeAvailable(date: Date, time: string): boolean {
     const today = new Date(this.currentDate);
     today.setHours(0, 0, 0, 0);
-
     const selectedDay = new Date(date);
     selectedDay.setHours(0, 0, 0, 0);
 

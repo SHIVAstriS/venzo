@@ -14,6 +14,8 @@ import { HostelManagement } from './features/products/hostel-management/hostel-m
 import { LetsConnect } from './features/lets-connect/lets-connect';
 import { EmployeeManagement } from './features/products/employee-management/employee-management';
 import { GetInTouch } from './features/get-in-touch/get-in-touch';
+import { Blog } from './features/blog/blog';
+import { Resources } from './features/resources/resources';
 export const routes: Routes = [
 
   // Home
@@ -60,14 +62,19 @@ export const routes: Routes = [
     path: 'solutions',
     component: Solutions
   },
-  
+
   { path: 'products/hostel-management', component: HostelManagement },
-{ path: 'lets-connect', component: LetsConnect },
-{ path: 'products/employee-management', component: EmployeeManagement },
-{
-  path: 'get-in-touch',
-  component: GetInTouch
-},
+  { path: 'lets-connect', component: LetsConnect },
+  { path: 'products/employee-management', component: EmployeeManagement },
+  {
+    path: 'get-in-touch',
+    component: GetInTouch
+  },
+  { path: 'blog', component: Blog },
+  {
+    path: 'resources',
+    component: Resources
+  },
   // Unknown routes (temporary fallback)
   {
     path: '**',
